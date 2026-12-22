@@ -1,0 +1,10 @@
+{
+  "name":"kpopkrillion",
+  "main":"_private/worker.mjs",
+  "compatibility_date":"2026-06-01",
+  "compatibility_flags":["nodejs_compat"],
+  "secrets":{"required":["KPOP_BANK_KEY"]},
+  "assets":{"binding":"ASSETS","directory":".","html_handling":"force-trailing-slash","not_found_handling":"404-page","run_worker_first":["/api/*"]},
+  "durable_objects":{"bindings":[{"name":"GAMES","class_name":"KpopStore"}]},
+  "migrations":[{"tag":"v1","new_sqlite_classes":["KpopStore"]}]
+}
