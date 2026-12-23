@@ -4,3 +4,9 @@
   Content-Security-Policy: frame-ancestors 'self'
 /sw.js
   Cache-Control: no-cache
+
+/practice/*
+  ! Content-Security-Policy
+  Content-Security-Policy: frame-ancestors https://kegillion.games; object-src 'none'; base-uri 'none'
+  X-Robots-Tag: noindex
+  Cache-Control: no-cache
