@@ -5,7 +5,10 @@ const allowed=new Set([
   "https://kabloom.cc",
   "https://gdkrillion.online",
   "https://fortillion.app",
-  "https://xmasillion.com"
+  "https://xmasillion.com",
+  "https://marvelillion.com",
+  "https://gymkrillion.online",
+  "https://siegekrillion.net"
 ])
 let launch
 function openPractice(){
