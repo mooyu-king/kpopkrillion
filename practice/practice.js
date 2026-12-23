@@ -1,4 +1,12 @@
-const allowed='https://kegillion.games'
+const allowed=new Set([
+  "https://kegillion.games",
+  "https://noillirk.co",
+  "https://farflungnoillirk.com",
+  "https://kabloom.cc",
+  "https://gdkrillion.online",
+  "https://fortillion.app",
+  "https://xmasillion.com"
+])
 let launch
 function openPractice(){
  return launch??=import('./round.js').then(()=>{
@@ -8,7 +16,7 @@ function openPractice(){
 }
 if(parent===window)openPractice()
 else window.addEventListener('message',async e=>{
- if(e.source!==parent||e.origin!==allowed||e.data!=='check-game')return
+ if(e.source!==parent||!allowed.has(e.origin)||e.data!=='check-game')return
  await openPractice()
- parent.postMessage('game-ready',allowed)
+ parent.postMessage('game-ready',e.origin)
 })

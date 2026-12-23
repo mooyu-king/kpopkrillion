@@ -7,6 +7,6 @@
 
 /practice/*
   ! Content-Security-Policy
-  Content-Security-Policy: frame-ancestors https://kegillion.games; object-src 'none'; base-uri 'none'
+  Content-Security-Policy: frame-ancestors https://kegillion.games https://noillirk.co https://farflungnoillirk.com https://kabloom.cc https://gdkrillion.online https://fortillion.app https://xmasillion.com; object-src 'none'; base-uri 'none'
   X-Robots-Tag: noindex
   Cache-Control: no-cache
